@@ -4,7 +4,6 @@ date: "2026-09-04"
 start_date: 2026-09-04
 end_date: 2026-09-12
 tags:
-  - "travel"
   - "albania"
   - "europe"
   - "kosovo"
@@ -36,22 +35,64 @@ get our rental car, which was booked from Cargini. With that, we got used to the
 right-hand driving and set off north for our guest house at Shkodër, where we'd leave our luggage
 and car to head to Valbona-Theth.
 
-### Shkodër, Valbona, Theth
+### Shkodër
 
 We stayed at [InTown Guesthouse](https://maps.app.goo.gl/CaPxz1sLp5Hh2AYZ9), which
 I highly recommend. The host was extremely kind and the location was right in the middle 
 of a lively street. At night, the bars open and the street is closed to cars. It's a 
 shame we didn't stick around for some drinks. The crowd was so lively on that Friday night.
 
-#### Valbona 
+#### Valbona
+
+#### Theth 
+
+We stayed a night in Theth to recharge before heading back the next day.
+I think it was the right choice ending the day at Theth! There's a bunch of 
+nice restaurants all within the main stretch of road.
+
+Our last meal of the day was pizza and beer at Pizzeri Jezerca. So good!
+Now, we're both rather hungry men, but we shared one pizza. I was surprised 
+to look around to see others having one whole pizza to themselves. I probably 
+should've done the same, they were so good. We even got free beer because they'd 
+poured too many pints.
+
+### Kruje 
+
+After our bus back to Tirana, we got back on the road and headed to Kruje, a slight 
+detour from our overall trajectory towards the border crossing at Kosovo.
+Thankfully, a local said a day was enough for Kruje, because that's all we had planned.
+
+It's a beautiful mountain town! The drive up was slightly nervewracking as streets
+narrowed and turns became sharper, not to mention our rental deposit on the line.
+
+I heard that the Albanian rugs come from Kruje, so it's best to get them here.
 
 ---
 
 ## Kosovo 
 
+We spent less than a day in Kosovo on our way to North Macedonia. Now, I don't know 
+if it's because we went straight into the city of Prizren, but the traffic was
+the hardest to negotiate here. We were happy to just find some [parking](https://maps.app.goo.gl/9gzPFwJA7CCfybgY9)
+and walk around the old town.
+
+The food here was, without contest, the best and cheapest in our entire trip.
+
+We sampled all sorts of dessert at [Embeltore Diti](https://maps.app.goo.gl/6V4ZxP5tJMBeVawm6),
+with the very hospitable owner. For lunch, before driving into North Macedonia, we walked 
+a huge detour, well worth it, for some grilled meat at [Ramqe's](https://maps.app.goo.gl/W6gYCVaGzhguNHQJ6).
+
 ---
 
 ## North Macedonia
+
+Our time in North Macedonia was mainly around two spots: hiking at Popova Shapka,
+a ski resort on the Sharr mountains, and chilling around Lake Ohrid, having completed
+all the strenuous bits of our itinerary.
+
+### Titov Vrv
+
+### Ohrid
 
 ---
 
@@ -119,4 +160,3 @@ touristy places.
 
 It depends on what you're buying. A beer and pizza in a tourist 
 spot like Theth is still going to be cheap and fulfilling. Gas is definitely cheaper outside of Albania. 
-
